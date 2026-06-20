@@ -1,0 +1,65 @@
+# ===== Environment / Secrets =====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# ===== Personal docs =====
+LEARNING.md
+QUICKSTART.md
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== Node =====
+node_modules/
+dist/
+dist-ssr/
+build/
+*.local
+.pnpm-store/
+.yarn/
+
+# ===== Logs =====
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Editors / OS =====
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ===== Project-specific =====
+backend/nginx_certbot/
+*.sqlite
+*.sqlite3
+*.db
+
+# ===== Coverage / Tests =====
+coverage/
+.coverage
+htmlcov/
+.tox/
